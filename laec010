@@ -1,0 +1,119 @@
+link video:
+https://drive.google.com/file/d/1gVKqEZG-I-jOETCWgds2Oo4Nq3vzjpqX/view?usp=drivesdk
+
+Link pagina:
+file:///C:/Users/danil/Desktop/kawan/index2.html
+
+
+
+obs: caso se a qualçidade ficou ruim o codigo esta aqui
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Kawan, desenvolvedor VScode e designer de interfaces.">
+  <title>Kawan | Desenvolvedor VScode</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Parte de cima -->
+  <section class="bg-gradient-to-r from-purple-600 to-indigo-500 text-white py-20">
+    <div class="container mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Olá, eu sou o Kawan👋</h1>
+      <p class="text-lg md:text-xl max-w-2xl mx-auto mb-6">Desenvolvedor apaixonado por criar interfaces modernas e intuitivas. Transformo ideias em experiências digitais.</p>
+      <a href="#projetos" class="bg-white text-purple-700 font-semibold px-6 py-3 rounded-full shadow-md hover:bg-gray-100 transition">Ver meus projetos</a>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-16">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-8">
+      <img src="Imagem do WhatsApp de 2025-11-09 à(s) 19.34.36_f06cd19e.jpg" alt="" class="w-48 h-48 rounded-full shadow-lg object-cover mx-auto md:mx-0">
+      <div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Sobre mim</h2>
+        <p class="text-gray-700 leading-relaxed mb-3">
+          Sou um desenvolvedor VScode focado em criar interfaces modernas com HTML, CSS, JavaScript e Tailwind CSS.
+          Tenho interesse em design de interfaces e na construção de experiências digitais envolventes e acessíveis.
+        </p>
+        <p class="text-gray-700 leading-relaxed">
+          Atualmente estou cursando Técnico em Informática e sempre buscando aprender novas tecnologias para evoluir como profissional.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="py-16 bg-gray-100 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-gray-900 mb-10">Habilidades</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">HTML5</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">CSS3 / Tailwind</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">Git / GitHub</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">Design Responsivo</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">Comunicação</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">Trabalho em Equipe</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">Resolução de Problemas</div>
+        <div class="bg-white shadow-md p-6 rounded-xl hover:shadow-lg transition">Inglês Técnico</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos" class="py-16 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-gray-900 mb-10">Projetos</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-1 transition transform">
+          <img src="https://www.tuacarreira.com/wp-content/uploads/2019/09/portfolio.jpg" alt="Projeto 1" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Portfólio Pessoal</h3>
+            <p class="text-gray-600 mb-4">Meu primeiro portfólio desenvolvido com HTML e Tailwind CSS.</p>
+            <a href="#" class="text-purple-600 font-semibold hover:underline">Ver projeto →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-1 transition transform">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.bX2LyWZwgIf3gp6jCtt3hgHaE8?pid=Api&P=0&h=180" alt="Projeto 2" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Sistema de Biblioteca</h3>
+            <p class="text-gray-600 mb-4">Interface simples para gerenciar empréstimo de livros, feita com HTML e Tailwind.</p>
+            <a href="#" class="text-purple-600 font-semibold hover:underline">Ver projeto →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-1 transition transform">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.Op1DTXVcdDvo8jgUpbE2lgHaE8?pid=Api&P=0&h=180" alt="Projeto 3" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Landing Page Criativa</h3>
+            <p class="text-gray-600 mb-4">Uma página moderna e responsiva com foco em conversão e experiência do usuário.</p>
+            <a href="#" class="text-purple-600 font-semibold hover:underline">Ver projeto →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="py-16 bg-purple-700 text-white text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-6">Entre em contato</h2>
+      <p class="mb-4">Me envie uma mensagem ou acompanhe meu trabalho nas redes:</p>
+      <ul class="space-y-2">
+        <li><strong>Email:</strong> <a href="mailto:Kawancesar47@gmail.com" class="underline hover:text-gray-200">@Kawancesar47.com</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/yKawan1" class="underline hover:text-gray-200">github.com/yKawan1</a></li>
+        <li><strong>Instagram:</strong> <a href="https://www.instagram.com/kawancesars?igsh=eHhtaTFoYjM4b3g4" class="underline hover:text-gray-200">@kawancesars</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-gray-900 text-gray-400 text-center py-4">
+    <p>© 2025 Kawan. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
